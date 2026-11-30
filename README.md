@@ -26,6 +26,7 @@ LeetCode solutions synced using LeetHub.
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Meghanadh169/DSA-sheet/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Meghanadh169/DSA-sheet/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Meghanadh169/DSA-sheet/tree/master/0189-rotate-array) |
+| [0322-coin-change](https://github.com/Meghanadh169/DSA-sheet/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/Meghanadh169/DSA-sheet/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Meghanadh169/DSA-sheet/tree/master/0455-assign-cookies) |
 | [0611-valid-triangle-number](https://github.com/Meghanadh169/DSA-sheet/tree/master/0611-valid-triangle-number) |
@@ -74,6 +75,7 @@ LeetCode solutions synced using LeetHub.
 | [0032-longest-valid-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/Meghanadh169/DSA-sheet/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Meghanadh169/DSA-sheet/tree/master/0085-maximal-rectangle) |
+| [0322-coin-change](https://github.com/Meghanadh169/DSA-sheet/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/Meghanadh169/DSA-sheet/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/Meghanadh169/DSA-sheet/tree/master/0509-fibonacci-number) |
 | [0931-minimum-falling-path-sum](https://github.com/Meghanadh169/DSA-sheet/tree/master/0931-minimum-falling-path-sum) |
@@ -208,6 +210,7 @@ LeetCode solutions synced using LeetHub.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Meghanadh169/DSA-sheet/tree/master/0322-coin-change) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Meghanadh169/DSA-sheet/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Union-Find
 |  |
@@ -307,4 +310,12 @@ LeetCode solutions synced using LeetHub.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Meghanadh169/DSA-sheet/tree/master/0075-sort-colors) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Meghanadh169/DSA-sheet/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Meghanadh169/DSA-sheet/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->

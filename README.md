@@ -31,6 +31,7 @@ LeetCode solutions synced using LeetHub.
 | [0455-assign-cookies](https://github.com/Meghanadh169/DSA-sheet/tree/master/0455-assign-cookies) |
 | [0494-target-sum](https://github.com/Meghanadh169/DSA-sheet/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0518-coin-change-ii) |
+| [0560-subarray-sum-equals-k](https://github.com/Meghanadh169/DSA-sheet/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/Meghanadh169/DSA-sheet/tree/master/0611-valid-triangle-number) |
 | [0704-binary-search](https://github.com/Meghanadh169/DSA-sheet/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/Meghanadh169/DSA-sheet/tree/master/0735-asteroid-collision) |
@@ -55,6 +56,7 @@ LeetCode solutions synced using LeetHub.
 | [0037-sudoku-solver](https://github.com/Meghanadh169/DSA-sheet/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/Meghanadh169/DSA-sheet/tree/master/0076-minimum-window-substring) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Meghanadh169/DSA-sheet/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0560-subarray-sum-equals-k](https://github.com/Meghanadh169/DSA-sheet/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Meghanadh169/DSA-sheet/tree/master/0567-permutation-in-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Meghanadh169/DSA-sheet/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Meghanadh169/DSA-sheet/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -101,6 +103,7 @@ LeetCode solutions synced using LeetHub.
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Meghanadh169/DSA-sheet/tree/master/0560-subarray-sum-equals-k) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## String
 |  |

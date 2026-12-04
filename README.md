@@ -129,6 +129,7 @@ LeetCode solutions synced using LeetHub.
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Meghanadh169/DSA-sheet/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Meghanadh169/DSA-sheet/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Meghanadh169/DSA-sheet/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Meghanadh169/DSA-sheet/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -185,6 +186,7 @@ LeetCode solutions synced using LeetHub.
 | [0567-permutation-in-string](https://github.com/Meghanadh169/DSA-sheet/tree/master/0567-permutation-in-string) |
 | [0611-valid-triangle-number](https://github.com/Meghanadh169/DSA-sheet/tree/master/0611-valid-triangle-number) |
 | [0844-backspace-string-compare](https://github.com/Meghanadh169/DSA-sheet/tree/master/0844-backspace-string-compare) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Meghanadh169/DSA-sheet/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |

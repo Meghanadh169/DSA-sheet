@@ -27,6 +27,7 @@ LeetCode solutions synced using LeetHub.
 | [0162-find-peak-element](https://github.com/Meghanadh169/DSA-sheet/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Meghanadh169/DSA-sheet/tree/master/0189-rotate-array) |
 | [0322-coin-change](https://github.com/Meghanadh169/DSA-sheet/tree/master/0322-coin-change) |
+| [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/Meghanadh169/DSA-sheet/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Meghanadh169/DSA-sheet/tree/master/0455-assign-cookies) |
 | [0494-target-sum](https://github.com/Meghanadh169/DSA-sheet/tree/master/0494-target-sum) |
@@ -55,6 +56,7 @@ LeetCode solutions synced using LeetHub.
 | [0003-longest-substring-without-repeating-characters](https://github.com/Meghanadh169/DSA-sheet/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0037-sudoku-solver](https://github.com/Meghanadh169/DSA-sheet/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/Meghanadh169/DSA-sheet/tree/master/0076-minimum-window-substring) |
+| [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Meghanadh169/DSA-sheet/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/Meghanadh169/DSA-sheet/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Meghanadh169/DSA-sheet/tree/master/0567-permutation-in-string) |
@@ -92,6 +94,7 @@ LeetCode solutions synced using LeetHub.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Segment Tree
 |  |
@@ -152,6 +155,7 @@ LeetCode solutions synced using LeetHub.
 | [0047-permutations-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/Meghanadh169/DSA-sheet/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Meghanadh169/DSA-sheet/tree/master/0075-sort-colors) |
+| [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/Meghanadh169/DSA-sheet/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Meghanadh169/DSA-sheet/tree/master/0455-assign-cookies) |
 | [0611-valid-triangle-number](https://github.com/Meghanadh169/DSA-sheet/tree/master/0611-valid-triangle-number) |
@@ -207,6 +211,7 @@ LeetCode solutions synced using LeetHub.
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 | [3620-network-recovery-pathways](https://github.com/Meghanadh169/DSA-sheet/tree/master/3620-network-recovery-pathways) |
 ## Shortest Path
 |  |
@@ -339,4 +344,16 @@ LeetCode solutions synced using LeetHub.
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/1143-longest-common-subsequence) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->

@@ -28,6 +28,7 @@ LeetCode solutions synced using LeetHub.
 | [0162-find-peak-element](https://github.com/Meghanadh169/DSA-sheet/tree/master/0162-find-peak-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Meghanadh169/DSA-sheet/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0189-rotate-array](https://github.com/Meghanadh169/DSA-sheet/tree/master/0189-rotate-array) |
+| [0300-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Meghanadh169/DSA-sheet/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/Meghanadh169/DSA-sheet/tree/master/0435-non-overlapping-intervals) |
@@ -87,6 +88,7 @@ LeetCode solutions synced using LeetHub.
 | [0085-maximal-rectangle](https://github.com/Meghanadh169/DSA-sheet/tree/master/0085-maximal-rectangle) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Meghanadh169/DSA-sheet/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0300-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Meghanadh169/DSA-sheet/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/Meghanadh169/DSA-sheet/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/Meghanadh169/DSA-sheet/tree/master/0494-target-sum) |
@@ -204,6 +206,7 @@ LeetCode solutions synced using LeetHub.
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Meghanadh169/DSA-sheet/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Meghanadh169/DSA-sheet/tree/master/0162-find-peak-element) |
 | [0278-first-bad-version](https://github.com/Meghanadh169/DSA-sheet/tree/master/0278-first-bad-version) |
+| [0300-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0300-longest-increasing-subsequence) |
 | [0611-valid-triangle-number](https://github.com/Meghanadh169/DSA-sheet/tree/master/0611-valid-triangle-number) |
 | [0704-binary-search](https://github.com/Meghanadh169/DSA-sheet/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Meghanadh169/DSA-sheet/tree/master/0875-koko-eating-bananas) |
@@ -372,4 +375,8 @@ LeetCode solutions synced using LeetHub.
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->

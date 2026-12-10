@@ -1,42 +1,41 @@
 class Solution {
     public int lengthOfLIS(int[] nums) {
-        int[][] dp=new int[nums.length+1][nums.length+1];
-        // for(int[] row : dp){
-        //     Arrays.fill(row,-1);
-        // }
-        // return findLIS(0,-1,nums,dp);
+        int n=nums.length;
+        int[] dp=new int[n];
+        Arrays.fill(dp,1);
+        int[] hash=new int[n];
+        int max=1;
+        int lastindex=0;
+        for(int i=0;i<n;i++){
+             hash[i]=i;
+            for(int prev=0;prev<i;prev++){
 
-
-        // tabulation method 
-
-        for(int i=0;i<=nums.length;i++){
-            dp[nums.length][i]=0;
-        }
-        for(int index=nums.length-1;index>=0;index--){
-
-            for(int prev_index=0;prev_index<=nums.length;prev_index++){
-                 int len= 0 + dp[index+1][prev_index];
-
-        if(prev_index==0|| nums[index]>nums[prev_index-1]){
-             len = Math.max(len,1+ dp[index+1][index+1]);
-
-        }
-          dp[index][prev_index]=len;
+                if(nums[prev]<nums[i] && 1 + dp[prev]>dp[i]){
+                    dp[i]=1+dp[prev];
+                    hash[i]=prev;
             }
+            }
+            if(dp[i]>max){
+              max=dp[i];
+              lastindex=i;
+            }
+
+          
         }
-       return  dp[0][0];
+        ArrayList<Integer> list=new ArrayList<>();
+        int ind=0;
+        list.add(nums[lastindex]);
+        while(hash[lastindex]!=lastindex){
+            lastindex=hash[lastindex];
+           list.add(nums[lastindex]);
+        }
+        Collections.reverse(list);
+        for(int i=0;i<list.size();i++){
+            System.out.print(list.get(i)+ " ");
+        }
+
+
+        return max;
+    
     }
-    // private static int findLIS(int index,int prev_index,int[] nums,int[][] dp){
- 
-
-    //       if(index==nums.length) return 0;
-    //       if(dp[index][prev_index+1] !=-1)return dp[index][prev_index+1];
-    //     int len= 0 + findLIS(index+1,prev_index,nums,dp);
-
-    //     if(prev_index==-1 || nums[index]>nums[prev_index]){
-    //          len = Math.max(len,1+ findLIS(index+1,index,nums,dp));
-
-    //     }
-    //     return dp[index][prev_index+1]=len;
-    // }
 }

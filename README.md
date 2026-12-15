@@ -38,6 +38,7 @@ LeetCode solutions synced using LeetHub.
 | [0518-coin-change-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Meghanadh169/DSA-sheet/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/Meghanadh169/DSA-sheet/tree/master/0611-valid-triangle-number) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/Meghanadh169/DSA-sheet/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/Meghanadh169/DSA-sheet/tree/master/0735-asteroid-collision) |
 | [0860-lemonade-change](https://github.com/Meghanadh169/DSA-sheet/tree/master/0860-lemonade-change) |
@@ -98,6 +99,7 @@ LeetCode solutions synced using LeetHub.
 | [0494-target-sum](https://github.com/Meghanadh169/DSA-sheet/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Meghanadh169/DSA-sheet/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0518-coin-change-ii) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0931-minimum-falling-path-sum](https://github.com/Meghanadh169/DSA-sheet/tree/master/0931-minimum-falling-path-sum) |
 | [1143-longest-common-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/1143-longest-common-subsequence) |
 | [1463-cherry-pickup-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/1463-cherry-pickup-ii) |
@@ -112,6 +114,7 @@ LeetCode solutions synced using LeetHub.
 ## Segment Tree
 |  |
 | ------- |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Merge Sort
 |  |
@@ -387,4 +390,9 @@ LeetCode solutions synced using LeetHub.
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0300-longest-increasing-subsequence) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0673-number-of-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->

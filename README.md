@@ -86,6 +86,7 @@ LeetCode solutions synced using LeetHub.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/Meghanadh169/DSA-sheet/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/Meghanadh169/DSA-sheet/tree/master/0070-climbing-stairs) |
@@ -130,6 +131,7 @@ LeetCode solutions synced using LeetHub.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Meghanadh169/DSA-sheet/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/Meghanadh169/DSA-sheet/tree/master/0044-wildcard-matching) |
 | [0067-add-binary](https://github.com/Meghanadh169/DSA-sheet/tree/master/0067-add-binary) |
@@ -285,6 +287,7 @@ LeetCode solutions synced using LeetHub.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0032-longest-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Meghanadh169/DSA-sheet/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Design
@@ -324,6 +327,7 @@ LeetCode solutions synced using LeetHub.
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/Meghanadh169/DSA-sheet/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Meghanadh169/DSA-sheet/tree/master/0046-permutations) |

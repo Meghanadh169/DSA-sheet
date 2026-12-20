@@ -93,6 +93,7 @@ LeetCode solutions synced using LeetHub.
 | [0070-climbing-stairs](https://github.com/Meghanadh169/DSA-sheet/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/Meghanadh169/DSA-sheet/tree/master/0085-maximal-rectangle) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0132-palindrome-partitioning-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0132-palindrome-partitioning-ii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Meghanadh169/DSA-sheet/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0300-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0300-longest-increasing-subsequence) |
 | [0312-burst-balloons](https://github.com/Meghanadh169/DSA-sheet/tree/master/0312-burst-balloons) |
@@ -138,6 +139,7 @@ LeetCode solutions synced using LeetHub.
 | [0044-wildcard-matching](https://github.com/Meghanadh169/DSA-sheet/tree/master/0044-wildcard-matching) |
 | [0067-add-binary](https://github.com/Meghanadh169/DSA-sheet/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/Meghanadh169/DSA-sheet/tree/master/0076-minimum-window-substring) |
+| [0132-palindrome-partitioning-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0132-palindrome-partitioning-ii) |
 | [0227-basic-calculator-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0227-basic-calculator-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Meghanadh169/DSA-sheet/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Meghanadh169/DSA-sheet/tree/master/0451-sort-characters-by-frequency) |

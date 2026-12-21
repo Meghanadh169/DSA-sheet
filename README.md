@@ -87,6 +87,7 @@ LeetCode solutions synced using LeetHub.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Meghanadh169/DSA-sheet/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/Meghanadh169/DSA-sheet/tree/master/0044-wildcard-matching) |
@@ -133,6 +134,7 @@ LeetCode solutions synced using LeetHub.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Meghanadh169/DSA-sheet/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/Meghanadh169/DSA-sheet/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Meghanadh169/DSA-sheet/tree/master/0032-longest-valid-parentheses) |
@@ -205,6 +207,7 @@ LeetCode solutions synced using LeetHub.
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Meghanadh169/DSA-sheet/tree/master/0005-longest-palindromic-substring) |
 | [0075-sort-colors](https://github.com/Meghanadh169/DSA-sheet/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Meghanadh169/DSA-sheet/tree/master/0189-rotate-array) |
 | [0455-assign-cookies](https://github.com/Meghanadh169/DSA-sheet/tree/master/0455-assign-cookies) |
@@ -403,4 +406,8 @@ LeetCode solutions synced using LeetHub.
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Meghanadh169/DSA-sheet/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->

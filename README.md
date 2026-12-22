@@ -41,6 +41,7 @@ LeetCode solutions synced using LeetHub.
 | [0611-valid-triangle-number](https://github.com/Meghanadh169/DSA-sheet/tree/master/0611-valid-triangle-number) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Meghanadh169/DSA-sheet/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/Meghanadh169/DSA-sheet/tree/master/0704-binary-search) |
+| [0706-design-hashmap](https://github.com/Meghanadh169/DSA-sheet/tree/master/0706-design-hashmap) |
 | [0735-asteroid-collision](https://github.com/Meghanadh169/DSA-sheet/tree/master/0735-asteroid-collision) |
 | [0860-lemonade-change](https://github.com/Meghanadh169/DSA-sheet/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Meghanadh169/DSA-sheet/tree/master/0875-koko-eating-bananas) |
@@ -68,6 +69,7 @@ LeetCode solutions synced using LeetHub.
 | [0451-sort-characters-by-frequency](https://github.com/Meghanadh169/DSA-sheet/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/Meghanadh169/DSA-sheet/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Meghanadh169/DSA-sheet/tree/master/0567-permutation-in-string) |
+| [0706-design-hashmap](https://github.com/Meghanadh169/DSA-sheet/tree/master/0706-design-hashmap) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Meghanadh169/DSA-sheet/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Meghanadh169/DSA-sheet/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/3739-count-subarrays-with-majority-element-ii) |
@@ -302,6 +304,7 @@ LeetCode solutions synced using LeetHub.
 | ------- |
 | [0155-min-stack](https://github.com/Meghanadh169/DSA-sheet/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Meghanadh169/DSA-sheet/tree/master/0225-implement-stack-using-queues) |
+| [0706-design-hashmap](https://github.com/Meghanadh169/DSA-sheet/tree/master/0706-design-hashmap) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/Meghanadh169/DSA-sheet/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Queue
 |  |
@@ -410,4 +413,12 @@ LeetCode solutions synced using LeetHub.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Meghanadh169/DSA-sheet/tree/master/0005-longest-palindromic-substring) |
+## Linked List
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/Meghanadh169/DSA-sheet/tree/master/0706-design-hashmap) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/Meghanadh169/DSA-sheet/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->

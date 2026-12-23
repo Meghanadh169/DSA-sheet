@@ -65,6 +65,7 @@ LeetCode solutions synced using LeetHub.
 | [0037-sudoku-solver](https://github.com/Meghanadh169/DSA-sheet/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/Meghanadh169/DSA-sheet/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/Meghanadh169/DSA-sheet/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0142-linked-list-cycle-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Meghanadh169/DSA-sheet/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Meghanadh169/DSA-sheet/tree/master/0451-sort-characters-by-frequency) |
@@ -214,6 +215,7 @@ LeetCode solutions synced using LeetHub.
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0075-sort-colors](https://github.com/Meghanadh169/DSA-sheet/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Meghanadh169/DSA-sheet/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0142-linked-list-cycle-ii) |
 | [0189-rotate-array](https://github.com/Meghanadh169/DSA-sheet/tree/master/0189-rotate-array) |
 | [0455-assign-cookies](https://github.com/Meghanadh169/DSA-sheet/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/Meghanadh169/DSA-sheet/tree/master/0567-permutation-in-string) |
@@ -421,6 +423,7 @@ LeetCode solutions synced using LeetHub.
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/Meghanadh169/DSA-sheet/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0142-linked-list-cycle-ii) |
 | [0328-odd-even-linked-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0328-odd-even-linked-list) |
 | [0706-design-hashmap](https://github.com/Meghanadh169/DSA-sheet/tree/master/0706-design-hashmap) |
 ## Hash Function
@@ -431,4 +434,5 @@ LeetCode solutions synced using LeetHub.
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Meghanadh169/DSA-sheet/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->

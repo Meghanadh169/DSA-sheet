@@ -210,6 +210,7 @@ LeetCode solutions synced using LeetHub.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Meghanadh169/DSA-sheet/tree/master/0005-longest-palindromic-substring) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0075-sort-colors](https://github.com/Meghanadh169/DSA-sheet/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Meghanadh169/DSA-sheet/tree/master/0189-rotate-array) |
 | [0455-assign-cookies](https://github.com/Meghanadh169/DSA-sheet/tree/master/0455-assign-cookies) |
@@ -416,6 +417,7 @@ LeetCode solutions synced using LeetHub.
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0706-design-hashmap](https://github.com/Meghanadh169/DSA-sheet/tree/master/0706-design-hashmap) |
 ## Hash Function
 |  |

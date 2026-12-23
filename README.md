@@ -418,6 +418,7 @@ LeetCode solutions synced using LeetHub.
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0328-odd-even-linked-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0328-odd-even-linked-list) |
 | [0706-design-hashmap](https://github.com/Meghanadh169/DSA-sheet/tree/master/0706-design-hashmap) |
 ## Hash Function
 |  |

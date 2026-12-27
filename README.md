@@ -213,6 +213,7 @@ LeetCode solutions synced using LeetHub.
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Meghanadh169/DSA-sheet/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0061-rotate-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Meghanadh169/DSA-sheet/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Meghanadh169/DSA-sheet/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0142-linked-list-cycle-ii) |
@@ -427,6 +428,7 @@ LeetCode solutions synced using LeetHub.
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0024-swap-nodes-in-pairs](https://github.com/Meghanadh169/DSA-sheet/tree/master/0024-swap-nodes-in-pairs) |
+| [0061-rotate-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0061-rotate-list) |
 | [0092-reverse-linked-list-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/Meghanadh169/DSA-sheet/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0142-linked-list-cycle-ii) |

@@ -118,6 +118,7 @@ LeetCode solutions synced using LeetHub.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0148-sort-list) |
 | [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Segment Tree
@@ -128,6 +129,7 @@ LeetCode solutions synced using LeetHub.
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0148-sort-list) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Prefix Sum
 |  |
@@ -188,6 +190,7 @@ LeetCode solutions synced using LeetHub.
 | [0047-permutations-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/Meghanadh169/DSA-sheet/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Meghanadh169/DSA-sheet/tree/master/0075-sort-colors) |
+| [0148-sort-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0148-sort-list) |
 | [0347-top-k-frequent-elements](https://github.com/Meghanadh169/DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 | [0368-largest-divisible-subset](https://github.com/Meghanadh169/DSA-sheet/tree/master/0368-largest-divisible-subset) |
 | [0435-non-overlapping-intervals](https://github.com/Meghanadh169/DSA-sheet/tree/master/0435-non-overlapping-intervals) |
@@ -217,6 +220,7 @@ LeetCode solutions synced using LeetHub.
 | [0075-sort-colors](https://github.com/Meghanadh169/DSA-sheet/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Meghanadh169/DSA-sheet/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0148-sort-list) |
 | [0189-rotate-array](https://github.com/Meghanadh169/DSA-sheet/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0234-palindrome-linked-list) |
 | [0455-assign-cookies](https://github.com/Meghanadh169/DSA-sheet/tree/master/0455-assign-cookies) |
@@ -435,6 +439,7 @@ LeetCode solutions synced using LeetHub.
 | [0092-reverse-linked-list-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/Meghanadh169/DSA-sheet/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Meghanadh169/DSA-sheet/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Meghanadh169/DSA-sheet/tree/master/0328-odd-even-linked-list) |
 | [0706-design-hashmap](https://github.com/Meghanadh169/DSA-sheet/tree/master/0706-design-hashmap) |
